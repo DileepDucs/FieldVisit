@@ -2,6 +2,12 @@
 
 An offline-first iOS app for field agents. Log shop visits, review today's visits, and track synchronization without requiring a live backend.
 
+## Screenshots
+
+| Today's visits | Log a visit |
+| :---: | :---: |
+| <img src="Demo/Screenshots/Visits.png" alt="Today's visits showing synchronized records" width="300"> | <img src="Demo/Screenshots/LogVisit.png" alt="Log visit form with shop name, outcome and note" width="300"> |
+
 ## Screen recording
 
 [Watch the 53-second FieldVisit demo](Demo/FieldVisit-Demo.mp4) showing visit creation, offline retry status, and automatic synchronization after reconnecting.
