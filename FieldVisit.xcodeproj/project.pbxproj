@@ -1,0 +1,342 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0AC69F0D4AFC4ED1BC399FAD /* SyncEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE14839262AD4508B0EE94FC /* SyncEngineTests.swift */; };
+		727E1B7B30D54AEA006A1DEB /* Visit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 727E1B7930D54AEA006A1DEB /* Visit.swift */; };
+		727E1B8430D54AFB006A1DEB /* VisitAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 727E1B7F30D54AFB006A1DEB /* VisitAPI.swift */; };
+		727E1B8530D54AFB006A1DEB /* VisitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 727E1B7C30D54AFB006A1DEB /* VisitRepository.swift */; };
+		727E1B8630D54AFB006A1DEB /* SyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 727E1B7E30D54AFB006A1DEB /* SyncEngine.swift */; };
+		727E1B8730D54AFB006A1DEB /* VisitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 727E1B8230D54AFB006A1DEB /* VisitsView.swift */; };
+		727E1B8830D54AFB006A1DEB /* VisitForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 727E1B8130D54AFB006A1DEB /* VisitForm.swift */; };
+		C1FAE7A748BF4578AE0C82C2 /* FieldVisitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCC5A14D45EA418CBE7C04F8 /* FieldVisitApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		11F58DACB2F245B79DB7E82F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 106E1CB3E9E045048CED5D71 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E34964C30F274E50A5CA9C9B;
+			remoteInfo = FieldVisit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		727E1B7930D54AEA006A1DEB /* Visit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Visit.swift; sourceTree = "<group>"; };
+		727E1B7C30D54AFB006A1DEB /* VisitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitRepository.swift; sourceTree = "<group>"; };
+		727E1B7E30D54AFB006A1DEB /* SyncEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncEngine.swift; sourceTree = "<group>"; };
+		727E1B7F30D54AFB006A1DEB /* VisitAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitAPI.swift; sourceTree = "<group>"; };
+		727E1B8130D54AFB006A1DEB /* VisitForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitForm.swift; sourceTree = "<group>"; };
+		727E1B8230D54AFB006A1DEB /* VisitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitsView.swift; sourceTree = "<group>"; };
+		7D2E59494E80413885262630 /* FieldVisit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = FieldVisit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A03E60B4205C4FE3A711E24A /* FieldVisitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = FieldVisitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCC5A14D45EA418CBE7C04F8 /* FieldVisitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FieldVisitApp.swift; sourceTree = "<group>"; };
+		EE14839262AD4508B0EE94FC /* SyncEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncEngineTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		6D18488D34684BB483CF65C5 /* FieldVisit */ = {
+			isa = PBXGroup;
+			children = (
+				BCC5A14D45EA418CBE7C04F8 /* FieldVisitApp.swift */,
+				727E1B7A30D54AEA006A1DEB /* Models */,
+				727E1B7D30D54AFB006A1DEB /* Persistence */,
+				727E1B8030D54AFB006A1DEB /* Sync */,
+				727E1B8330D54AFB006A1DEB /* Views */,
+			);
+			path = FieldVisit;
+			sourceTree = "<group>";
+		};
+		727E1B7A30D54AEA006A1DEB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				727E1B7930D54AEA006A1DEB /* Visit.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		727E1B7D30D54AFB006A1DEB /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				727E1B7C30D54AFB006A1DEB /* VisitRepository.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		727E1B8030D54AFB006A1DEB /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				727E1B7E30D54AFB006A1DEB /* SyncEngine.swift */,
+				727E1B7F30D54AFB006A1DEB /* VisitAPI.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		727E1B8330D54AFB006A1DEB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				727E1B8130D54AFB006A1DEB /* VisitForm.swift */,
+				727E1B8230D54AFB006A1DEB /* VisitsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		96A2516082EE400D90CC1C57 = {
+			isa = PBXGroup;
+			children = (
+				6D18488D34684BB483CF65C5 /* FieldVisit */,
+				D5519F456DB441D6A172A7BA /* FieldVisitTests */,
+				CA17B7DBA879418BBDD3F096 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CA17B7DBA879418BBDD3F096 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7D2E59494E80413885262630 /* FieldVisit.app */,
+				A03E60B4205C4FE3A711E24A /* FieldVisitTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D5519F456DB441D6A172A7BA /* FieldVisitTests */ = {
+			isa = PBXGroup;
+			children = (
+				EE14839262AD4508B0EE94FC /* SyncEngineTests.swift */,
+			);
+			path = FieldVisitTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		548BFC2E859E41E99E3701A4 /* FieldVisitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A876CFEDA56400CB23B58D5 /* Build configuration list for PBXNativeTarget "FieldVisitTests" */;
+			buildPhases = (
+				9D24CA750A0C4A6E97AFB355 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				256C904628BF40ED93709AB8 /* PBXTargetDependency */,
+			);
+			name = FieldVisitTests;
+			productName = FieldVisitTests;
+			productReference = A03E60B4205C4FE3A711E24A /* FieldVisitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E34964C30F274E50A5CA9C9B /* FieldVisit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7CEE83076EC4D21AAEF292E /* Build configuration list for PBXNativeTarget "FieldVisit" */;
+			buildPhases = (
+				FEFBCED4354A41558CAB04AB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FieldVisit;
+			productName = FieldVisit;
+			productReference = 7D2E59494E80413885262630 /* FieldVisit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		106E1CB3E9E045048CED5D71 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = F6C62E0E0FBB4D1985730FC5 /* Build configuration list for PBXProject "FieldVisit" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 96A2516082EE400D90CC1C57;
+			productRefGroup = CA17B7DBA879418BBDD3F096 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E34964C30F274E50A5CA9C9B /* FieldVisit */,
+				548BFC2E859E41E99E3701A4 /* FieldVisitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9D24CA750A0C4A6E97AFB355 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0AC69F0D4AFC4ED1BC399FAD /* SyncEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEFBCED4354A41558CAB04AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1FAE7A748BF4578AE0C82C2 /* FieldVisitApp.swift in Sources */,
+				727E1B7B30D54AEA006A1DEB /* Visit.swift in Sources */,
+				727E1B8430D54AFB006A1DEB /* VisitAPI.swift in Sources */,
+				727E1B8530D54AFB006A1DEB /* VisitRepository.swift in Sources */,
+				727E1B8630D54AFB006A1DEB /* SyncEngine.swift in Sources */,
+				727E1B8730D54AFB006A1DEB /* VisitsView.swift in Sources */,
+				727E1B8830D54AFB006A1DEB /* VisitForm.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		256C904628BF40ED93709AB8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E34964C30F274E50A5CA9C9B /* FieldVisit */;
+			targetProxy = 11F58DACB2F245B79DB7E82F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01D26D22BE5F4AF3BEC24573 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		67C6330E2B3C47BB881B328D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dileep.FieldVisitTests;
+				PRODUCT_NAME = FieldVisitTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FieldVisit.app/FieldVisit";
+			};
+			name = Release;
+		};
+		8BFCD9F52BB6499A887F8DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dileep.FieldVisitTests;
+				PRODUCT_NAME = FieldVisitTests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FieldVisit.app/FieldVisit";
+			};
+			name = Debug;
+		};
+		8CD000E96F684D828608B841 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = FieldVisit;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dileep.FieldVisit;
+				PRODUCT_NAME = FieldVisit;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		92906B93FC264828BD324305 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = FieldVisit;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dileep.FieldVisit;
+				PRODUCT_NAME = FieldVisit;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA160287C447469985CE2F99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A876CFEDA56400CB23B58D5 /* Build configuration list for PBXNativeTarget "FieldVisitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8BFCD9F52BB6499A887F8DD0 /* Debug */,
+				67C6330E2B3C47BB881B328D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7CEE83076EC4D21AAEF292E /* Build configuration list for PBXNativeTarget "FieldVisit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CD000E96F684D828608B841 /* Debug */,
+				92906B93FC264828BD324305 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6C62E0E0FBB4D1985730FC5 /* Build configuration list for PBXProject "FieldVisit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01D26D22BE5F4AF3BEC24573 /* Debug */,
+				AA160287C447469985CE2F99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 106E1CB3E9E045048CED5D71 /* Project object */;
+}
