@@ -2,6 +2,10 @@
 
 An offline-first iOS app for field agents. Log shop visits, review today's visits, and track synchronization without requiring a live backend.
 
+## Screen recording
+
+[Watch the 53-second FieldVisit demo](Demo/FieldVisit-Demo.mp4) showing visit creation, offline retry status, and automatic synchronization after reconnecting.
+
 ## Run
 
 Requires Xcode and an iOS 17+ simulator or device.
@@ -16,7 +20,7 @@ Select an installed simulator if its name differs.
 
 ## Try offline mode
 
-Turn on **Simulate offline**, log a visit, and note its retry status. Quit and reopen the app to verify local persistence. Turn offline mode off and the visit will synchronize. The fake API deliberately fails while offline and replaces records by UUID to model an idempotent endpoint.
+Turn on **Simulate offline**, log a visit, and note its retry status. Turn offline mode off to synchronize it. Quit and reopen the app to verify local persistence. The simulation resets to online on relaunch. The fake API deliberately fails while offline and replaces records by UUID to model an idempotent endpoint.
 
 ## Architecture
 
